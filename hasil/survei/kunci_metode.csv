@@ -1,0 +1,11 @@
+﻿id,foto,mask_pct,file,A,B,C
+01,Lemari,25,01_lemari_25pct.png,Navier-Stokes,LaMa,Telea
+02,Laptop,40,02_laptop_40pct.png,Telea,Navier-Stokes,LaMa
+03,Boneka,10,03_boneka_10pct.png,Navier-Stokes,Telea,LaMa
+04,Gorden,25,04_gorden_25pct.png,LaMa,Telea,Navier-Stokes
+05,Lantai keramik,40,05_lantai_keramik_40pct.png,Telea,Navier-Stokes,LaMa
+06,Pintu,40,06_pintu_40pct.png,LaMa,Navier-Stokes,Telea
+07,Galon air,10,07_galon_air_10pct.png,Telea,LaMa,Navier-Stokes
+08,Seprai,25,08_seprai_25pct.png,LaMa,Telea,Navier-Stokes
+09,Botol minum,10,09_botol_minum_10pct.png,Navier-Stokes,LaMa,Telea
+10,Tempat sampah,40,10_tempat_sampah_40pct.png,LaMa,Telea,Navier-Stokes

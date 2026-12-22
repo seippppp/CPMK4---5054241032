@@ -64,3 +64,7 @@ LaMa memperoleh rata-rata PSNR dan SSIM tertinggi serta LPIPS terendah pada kedu
 ### Kesimpulan
 
 Berdasarkan hasil eksperimen, tiga dari empat hipotesis awal didukung. LaMa unggul dalam kualitas rekonstruksi rata-rata pada seluruh ukuran mask, termasuk wilayah bertekstur dan struktur yang terpotong. Telea unggul dalam waktu inferensi dan dapat dipilih ketika kecepatan pemrosesan menjadi prioritas. Selisih waktu ini berlaku pada pengujian yang menggunakan CPU untuk Telea dan Navier–Stokes serta GPU untuk LaMa.
+
+### Hasil penilaian subjektif sementara (23 Desember 2026)
+
+Enam responden telah menjawab sepuluh pertanyaan dengan urutan metode diacak. LaMa memperoleh 58 dari 60 suara (96,67%), sedangkan Telea dan Navier-Stokes masing-masing memperoleh satu suara (1,67%). Pada mask 25% dan 40%, LaMa memperoleh 40 dari 42 suara (95,24%). Hasil subjektif ini konsisten dengan H1 dan keunggulan LPIPS LaMa pada mask besar. Hasil rekapitulasi dapat dilihat pada [ringkasan suara survei](hasil/survei/ringkasan_suara.csv).
