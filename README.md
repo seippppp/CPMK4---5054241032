@@ -1,3 +1,5 @@
+[Tonton video demo di YouTube](https://youtu.be/JTBBD5zxclo)
+
 # CPMK 4 Visi Komputer - Image Inpainting
 
 **NRP 5054241032 | Track I | EA234503 Visi Komputer | Desember 2026**
@@ -32,13 +34,18 @@ python -m pip install -r requirements.txt
 
 LaMa menggunakan GPU CUDA jika tersedia dan CPU jika tidak. Eksperimen awal menggunakan PyTorch dengan CUDA 12.6. Instalasi CPU juga dapat menjalankan pipeline, dengan waktu proses yang berbeda.
 
-Unduh bobot LaMa apabila belum tersedia (sekitar 206 MB).
+[Unduh bobot pralatih LaMa (big-lama.pt, sekitar 206 MB)](https://huggingface.co/okaris/simple-lama/resolve/d5706085cdbdd5eb72503fdcd9fa648e952cfa53/big-lama.pt) dan simpan sebagai `models/big-lama.pt`. Untuk mengunduh atau memverifikasi bobot secara otomatis, jalankan perintah berikut.
 
 ```powershell
 python run_all.py --download-model
 ```
 
-Bobot berasal dari [okaris/simple-lama](https://huggingface.co/okaris/simple-lama/commit/d5706085cdbdd5eb72503fdcd9fa648e952cfa53) dan diperiksa menggunakan SHA-256 agar identik dengan bobot lokal eksperimen. Pada penggunaan pertama, LPIPS juga membutuhkan bobot SqueezeNet yang diunduh oleh PyTorch apabila belum ada di cache.
+**Kredit LaMa**
+
+- Model dikembangkan oleh [Roman Suvorov dkk. (WACV 2022)](https://github.com/advimman/lama).
+- File bobot `big-lama.pt` yang digunakan dalam eksperimen tersedia di [okaris/simple-lama di Hugging Face](https://huggingface.co/okaris/simple-lama/commit/d5706085cdbdd5eb72503fdcd9fa648e952cfa53).
+
+Skrip memeriksa SHA-256 bobot agar identik dengan bobot lokal eksperimen. Pada penggunaan pertama, LPIPS juga membutuhkan bobot SqueezeNet yang diunduh oleh PyTorch apabila belum ada di cache.
 
 Untuk mereproduksi seluruh eksperimen, tabel, grafik, galeri, dan gambar survei:
 
