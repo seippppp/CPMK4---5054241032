@@ -107,34 +107,34 @@ Contoh dipilih berdasarkan LPIPS wilayah mask dari 90 hasil evaluasi. Dua foto b
 
 ### Penilaian subjektif
 
-Sepuluh grid anonim A/B/C telah disiapkan di `hasil/survei/gambar_form` dengan urutan metode diacak dan seimbang. Data mencakup tiga kasus mask 10%, tiga kasus mask 25%, dan empat kasus mask 40%. Responden memilih hasil yang paling realistis. Berdasarkan respons sementara per 23 Desember 2026, terdapat 6 responden yang menjawab seluruh 10 pertanyaan, menghasilkan 60 suara. Jumlah ini telah memenuhi syarat minimal 5 responden. Pilihan A/B/C diterjemahkan menggunakan [kunci metode](hasil/survei/kunci_metode.csv).
+Sepuluh grid anonim A/B/C telah disiapkan di `hasil/survei/gambar_form` dengan urutan metode diacak dan seimbang. Data mencakup tiga kasus mask 10%, tiga kasus mask 25%, dan empat kasus mask 40%. Responden memilih hasil yang paling realistis. Berdasarkan respons sementara per 23 Desember 2026, terdapat 13 responden yang menjawab seluruh 10 pertanyaan, menghasilkan 130 suara. Jumlah ini telah memenuhi syarat minimal 5 responden. Pilihan A/B/C diterjemahkan menggunakan [kunci metode](hasil/survei/kunci_metode.csv).
 
 | Metode | Jumlah suara | Persentase |
 |---|---:|---:|
-| Telea | 1 | 1,67% |
-| Navier-Stokes | 1 | 1,67% |
-| LaMa | 58 | 96,67% |
-| Total | 60 | 100% |
+| Telea | 2 | 1,54% |
+| Navier-Stokes | 5 | 3,85% |
+| LaMa | 123 | 94,62% |
+| Total | 130 | 100% |
 
 Selisih penjumlahan persentase sebesar 0,01 poin persentase disebabkan pembulatan.
 
 | Foto | Mask | Telea | Navier-Stokes | LaMa | Total |
 |---|---:|---:|---:|---:|---:|
-| Lemari | 25% | 1 | 0 | 5 | 6 |
-| Laptop | 40% | 0 | 1 | 5 | 6 |
-| Boneka | 10% | 0 | 0 | 6 | 6 |
-| Gorden | 25% | 0 | 0 | 6 | 6 |
-| Lantai keramik | 40% | 0 | 0 | 6 | 6 |
-| Pintu | 40% | 0 | 0 | 6 | 6 |
-| Galon air | 10% | 0 | 0 | 6 | 6 |
-| Seprai | 25% | 0 | 0 | 6 | 6 |
-| Botol minum | 10% | 0 | 0 | 6 | 6 |
-| Tempat sampah | 40% | 0 | 0 | 6 | 6 |
-| Total | | 1 | 1 | 58 | 60 |
+| Lemari | 25% | 1 | 0 | 12 | 13 |
+| Laptop | 40% | 0 | 2 | 11 | 13 |
+| Boneka | 10% | 0 | 0 | 13 | 13 |
+| Gorden | 25% | 0 | 0 | 13 | 13 |
+| Lantai keramik | 40% | 0 | 0 | 13 | 13 |
+| Pintu | 40% | 0 | 0 | 13 | 13 |
+| Galon air | 10% | 0 | 0 | 13 | 13 |
+| Seprai | 25% | 0 | 0 | 13 | 13 |
+| Botol minum | 10% | 0 | 0 | 13 | 13 |
+| Tempat sampah | 40% | 1 | 3 | 9 | 13 |
+| Total | | 2 | 5 | 123 | 130 |
 
 ![Grafik hasil penilaian subjektif sementara](hasil/survei/ringkasan_suara.png)
 
-LaMa memperoleh suara terbanyak pada seluruh 10 foto dan dipilih oleh seluruh responden pada 8 foto. Satu responden memilih Telea pada lemari dan satu responden memilih Navier-Stokes pada laptop. Pada mask 25% dan 40%, LaMa memperoleh 40 dari 42 suara (95,24%). Hasil ini konsisten dengan LPIPS rata-rata LaMa yang lebih rendah pada eksperimen kuantitatif, khususnya pada mask besar. Kesimpulan subjektif masih terbatas pada enam responden dan sepuluh kasus yang disurvei.
+LaMa memperoleh suara terbanyak pada seluruh 10 foto dan dipilih oleh seluruh responden pada 7 foto. Telea mendapat satu suara pada foto lemari dan satu pada foto tempat sampah. Navier-Stokes mendapat dua suara pada foto laptop dan tiga pada foto tempat sampah. Pada mask 25% dan 40%, LaMa memperoleh 84 dari 91 suara (92,31%). Hasil ini konsisten dengan LPIPS rata-rata LaMa yang lebih rendah pada eksperimen kuantitatif, khususnya pada mask besar. Kesimpulan subjektif masih terbatas pada 13 responden dan sepuluh kasus yang disurvei.
 
 Data penghitungan tersedia pada [suara per foto](hasil/survei/suara_per_foto.csv) dan [ringkasan suara](hasil/survei/ringkasan_suara.csv).
 
@@ -228,4 +228,4 @@ Pada mask besar, kepala, mata, dan paruh boneka tidak berhasil muncul kembali. S
 
 LaMa memberikan kualitas rekonstruksi rata-rata terbaik, terutama pada area hilang besar. Telea menunjukkan waktu proses terendah dan cocok untuk pemrosesan cepat. Eksperimen radius menunjukkan adanya kompromi antara metrik piksel dan perseptual, radius 3 memberikan keseimbangan yang baik pada kondisi pengujian. Hasil tiga kasus gagal mengilustrasikan keterbatasan perambatan lokal dan inferensi semantik ketika informasi asli banyak hilang.
 
-Hasil penilaian subjektif sementara juga mendukung keunggulan visual LaMa, dengan 58 dari 60 suara (96,67%) dari enam responden. Hasil survei ini melengkapi evaluasi metrik dan inspeksi gambar.
+Hasil penilaian subjektif sementara juga mendukung keunggulan visual LaMa, dengan 123 dari 130 suara (94,62%) dari 13 responden. Hasil survei ini melengkapi evaluasi metrik dan inspeksi gambar.

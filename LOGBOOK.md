@@ -23,3 +23,4 @@
 | 23 Des | Menyusun laporan akhir | Analisis eksperimen dan ablasi | Lengkapi hasil survei |
 | 23 Des | Menguji reproduksi dan demo | 90 evaluasi, 150 ablasi, 10 grid survei berhasil dibuat ulang | Siapkan live demo |
 | 23 Des | Mengolah hasil survei sementara | 6 responden, 60 suara, LaMa 58 suara | Perbarui laporan |
+| 23 Des | Menambahkan 7 respons survei | 13 responden, 130 suara, LaMa 123 suara | Rekap, grafik, laporan, dan presentasi diperbarui |

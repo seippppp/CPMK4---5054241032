@@ -67,4 +67,4 @@ Berdasarkan hasil eksperimen, tiga dari empat hipotesis awal didukung. LaMa ungg
 
 ### Hasil penilaian subjektif sementara (23 Desember 2026)
 
-Enam responden telah menjawab sepuluh pertanyaan dengan urutan metode diacak. LaMa memperoleh 58 dari 60 suara (96,67%), sedangkan Telea dan Navier-Stokes masing-masing memperoleh satu suara (1,67%). Pada mask 25% dan 40%, LaMa memperoleh 40 dari 42 suara (95,24%). Hasil subjektif ini konsisten dengan H1 dan keunggulan LPIPS LaMa pada mask besar. Hasil rekapitulasi dapat dilihat pada [ringkasan suara survei](hasil/survei/ringkasan_suara.csv).
+Sebanyak 13 responden telah menjawab sepuluh pertanyaan dengan urutan metode diacak. LaMa memperoleh 123 dari 130 suara (94,62%), sedangkan Telea memperoleh 2 suara (1,54%) dan Navier-Stokes 5 suara (3,85%). Pada mask 25% dan 40%, LaMa memperoleh 84 dari 91 suara (92,31%). Hasil subjektif ini konsisten dengan H1 dan keunggulan LPIPS LaMa pada mask besar. Hasil rekapitulasi dapat dilihat pada [ringkasan suara survei](hasil/survei/ringkasan_suara.csv).

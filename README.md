@@ -83,13 +83,13 @@ LaMa memperoleh kualitas rekonstruksi rata-rata terbaik, sedangkan Telea memilik
 
 ## Hasil survei subjektif sementara
 
-Per 23 Desember 2026, enam responden telah menjawab 10 pertanyaan A/B/C sehingga terdapat 60 suara dan syarat minimal lima responden telah terpenuhi.
+Per 23 Desember 2026, 13 responden telah menjawab 10 pertanyaan A/B/C sehingga terdapat 130 suara dan syarat minimal lima responden telah terpenuhi.
 
 | Metode | Suara | Persentase |
 |---|---:|---:|
-| Telea | 1 | 1,67% |
-| Navier-Stokes | 1 | 1,67% |
-| LaMa | 58 | 96,67% |
+| Telea | 2 | 1,54% |
+| Navier-Stokes | 5 | 3,85% |
+| LaMa | 123 | 94,62% |
 
 LaMa memperoleh suara terbanyak pada seluruh 10 foto dan hasil ini konsisten dengan LPIPS rata-rata terendah pada evaluasi kuantitatif.
 
